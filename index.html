@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1014">
-  <meta name="description" content="Интерактивная лаборатория об искусственном интеллекте: история, обучение модели, генерация текста и проверка знаний.">
-  <title>AI / За пределами магии</title>
+  <meta name="description" content="Учебный сайт об искусственном интеллекте: основные задачи, история, пример обучения модели, генерация текста и тест.">
+  <title>AI — учебный сайт</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/enhance.css">
   <script src="js/enhance.js" defer></script>
@@ -14,43 +14,43 @@
 <body>
 <a class="skip" href="#main">Перейти к содержанию</a>
 <header class="header">
-  <a class="logo" href="#home" aria-label="AI Lab — на главную"><span class="logo-mark">AI</span><span>BEYOND MAGIC<span class="logo-sub">ИНТЕРАКТИВНАЯ ЛАБОРАТОРИЯ</span></span></a>
+  <a class="logo" href="#home" aria-label="AI — на главную"><span class="logo-mark">AI</span><span>УЧЕБНЫЙ ГИД<span class="logo-sub">ОСНОВЫ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА</span></span></a>
   <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button">Меню <span>+</span></button>
   <nav id="navigation" aria-label="Основная навигация">
-    <a href="#map">Карта ИИ</a><a href="#history">История</a><a href="#lab">Лаборатория</a><a href="#language">Текст</a><a href="#quiz">Квиз</a>
+    <a href="#map">Задачи</a><a href="#history">Этапы</a><a href="#lab">Модель</a><a href="#language">Текст</a><a href="#quiz">Вопросы</a>
   </nav>
-  <span class="header-status"><i></i> SYSTEM ONLINE</span>
+  <span class="header-status"><i></i> ПРОЕКТ АИП</span>
 </header>
 <main id="main">
 <section id="home" class="hero section">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="tiny-square"></span> НЕ МАГИЯ. МАТЕМАТИКА И ДАННЫЕ.</p>
-    <h1>Машина отвечает.<br>Но <span class="accent">откуда</span><br>берётся ответ?</h1>
-    <p class="lead">Загляни за интерфейс искусственного интеллекта. Разбери его на понятные идеи — и обучи свою первую модель прямо здесь.</p>
-    <div class="actions"><a class="button primary" href="#lab">Провести эксперимент <span>↗</span></a><a class="button secondary" href="#map">Сначала разобраться <span>↓</span></a></div>
-    <div class="hero-meta"><span>01 / ИСТОРИЯ</span><span>02 / ЭКСПЕРИМЕНТЫ</span><span>03 / ПРОВЕРКА ЗНАНИЙ</span></div>
+    <p class="eyebrow"><span class="tiny-square"></span> УЧЕБНЫЙ ПРОЕКТ ПО ТЕМЕ AI</p>
+    <h1>Как устроен<br><span class="accent">искусственный</span><br>интеллект?</h1>
+    <p class="lead">Краткий разбор основных задач ИИ, ключевых этапов развития и простой пример обучения модели прямо в браузере.</p>
+    <div class="actions"><a class="button primary" href="#lab">Открыть пример модели <span>↗</span></a><a class="button secondary" href="#map">Посмотреть задачи <span>↓</span></a></div>
+    <div class="hero-meta"><span>01 / ЗАДАЧИ И ИСТОРИЯ</span><span>02 / МОДЕЛЬ И ТЕКСТ</span><span>03 / ПРОВЕРКА</span></div>
   </div>
   <div class="hero-art">
-    <div class="art-top"><span>NEURAL FIELD / VISUAL METAPHOR</span><span class="live-dot">LIVE</span></div>
+    <div class="art-top"><span>ГРАФИЧЕСКАЯ СХЕМА / УЗЛЫ И СВЯЗИ</span><span class="live-dot">АКТИВНО</span></div>
     <canvas id="network" aria-label="Декоративная анимация сети точек"></canvas>
     <div class="art-center" aria-hidden="true"><span class="orbit"></span><span class="core">AI</span></div>
-    <div class="art-bottom"><span>ПОВЕДИ КУРСОРОМ ПО СЕТИ</span><span>Это образ, не схема модели</span></div>
+    <div class="art-bottom"><span>ПОВЕДИ КУРСОРОМ ПО ПОЛЮ</span><span>Анимация для наглядности</span></div>
   </div>
-  <div class="hero-footer"><span>SCROLL TO EXPLORE</span><span>↓</span><span>ОТ ЛЮБОПЫТСТВА К ПОНИМАНИЮ</span></div>
+  <div class="hero-footer"><span>ПРОКРУТИТЕ ВНИЗ</span><span>↓</span><span>УЧЕБНЫЙ ПРОЕКТ AI</span></div>
 </section>
 <section id="map" class="section">
-  <div class="section-heading"><div><p class="eyebrow">01 / КАРТА ТЕРРИТОРИИ</p><h2>ИИ — не только чат.</h2></div><p>Одна область. Разные задачи.<br>Выбери карточку, чтобы открыть пример.</p></div>
+  <div class="section-heading"><div><p class="eyebrow">01 / ОСНОВНЫЕ ЗАДАЧИ</p><h2>Что умеют системы ИИ</h2></div><p>Нажмите на карточку, чтобы прочитать краткое пояснение и пример.</p></div>
   <div class="topic-grid">
-    <button class="topic active" data-topic="vision" aria-pressed="true"><span class="topic-number">01</span><span class="topic-icon" aria-hidden="true">◉</span><strong>Увидеть</strong><span>Распознавать изображения</span><span class="topic-arrow">↗</span></button>
-    <button class="topic" data-topic="patterns" aria-pressed="false"><span class="topic-number">02</span><span class="topic-icon" aria-hidden="true">∿</span><strong>Найти связь</strong><span>Изучать закономерности</span><span class="topic-arrow">↗</span></button>
-    <button class="topic" data-topic="actions" aria-pressed="false"><span class="topic-number">03</span><span class="topic-icon" aria-hidden="true">⌘</span><strong>Выбрать ход</strong><span>Планировать действия</span><span class="topic-arrow">↗</span></button>
-    <button class="topic" data-topic="text" aria-pressed="false"><span class="topic-number">04</span><span class="topic-icon" aria-hidden="true">Aa</span><strong>Создать текст</strong><span>Продолжать контекст</span><span class="topic-arrow">↗</span></button>
+    <button class="topic active" data-topic="vision" aria-pressed="true"><span class="topic-number">01</span><span class="topic-icon" aria-hidden="true">◉</span><strong>Картинки</strong><span>Компьютерное зрение</span><span class="topic-arrow">↗</span></button>
+    <button class="topic" data-topic="patterns" aria-pressed="false"><span class="topic-number">02</span><span class="topic-icon" aria-hidden="true">∿</span><strong>Данные</strong><span>Поиск закономерностей</span><span class="topic-arrow">↗</span></button>
+    <button class="topic" data-topic="actions" aria-pressed="false"><span class="topic-number">03</span><span class="topic-icon" aria-hidden="true">⌘</span><strong>Действия</strong><span>Обучение с подкреплением</span><span class="topic-arrow">↗</span></button>
+    <button class="topic" data-topic="text" aria-pressed="false"><span class="topic-number">04</span><span class="topic-icon" aria-hidden="true">Aa</span><strong>Текст</strong><span>Языковые модели</span><span class="topic-arrow">↗</span></button>
   </div>
-  <div class="topic-detail panel" aria-live="polite"><span class="detail-label">ПОД МИКРОСКОПОМ</span><h3 id="topic-title">Распознавание изображений</h3><p id="topic-description">Модель получает числовое представление изображения и ищет признаки, полезные для задачи. Например, учится различать кошек и собак по размеченным примерам. Это не безошибочное «зрение»: необычный ракурс или незнакомые условия могут привести к ошибке.</p><p class="muted" id="topic-example">Пример: классификация фотографии. Результат: оценки для категорий «кошка» и «собака».</p></div>
-  <p class="section-note">Это карта задач, а не строгая классификация. Машинное обучение — часть ИИ; нейросети — один из подходов машинного обучения. Не всякий ИИ является нейросетью.</p>
+  <div class="topic-detail panel" aria-live="polite"><span class="detail-label">ПОДРОБНЕЕ</span><h3 id="topic-title">Распознавание изображений</h3><p id="topic-description">Модель получает числовое представление изображения и ищет признаки, полезные для задачи. Например, учится различать кошек и собак по размеченным примерам. Это не безошибочное «зрение»: необычный ракурс или незнакомые условия могут привести к ошибке.</p><p class="muted" id="topic-example">Пример: классификация фотографии. Результат: оценки для категорий «кошка» и «собака».</p></div>
+  <p class="section-note">Машинное обучение входит в область ИИ, а нейросети — лишь один из методов. Не каждая задача требует сложных нейросетей.</p>
 </section>
 <section id="history" class="section">
-  <div class="section-heading"><div><p class="eyebrow">02 / ПОВОРОТНЫЕ МОМЕНТЫ</p><h2>До того, как появился чат.</h2></div><p>Не вся история ИИ.<br>Пять остановок, меняющих масштаб.</p></div>
+  <div class="section-heading"><div><p class="eyebrow">02 / ИСТОРИЯ</p><h2>Ключевые вехи</h2></div><p>Выберите год, чтобы посмотреть краткую справку по событию.</p></div>
   <div class="timeline" role="group" aria-label="Выберите историческое событие">
     <button class="timeline-item active" data-era="0" aria-pressed="true"><span>1956</span><i></i><small>Дартмут</small></button>
     <button class="timeline-item" data-era="1" aria-pressed="false"><span>1997</span><i></i><small>Deep Blue</small></button>
@@ -58,42 +58,42 @@
     <button class="timeline-item" data-era="3" aria-pressed="false"><span>2017</span><i></i><small>Transformer</small></button>
     <button class="timeline-item" data-era="4" aria-pressed="false"><span>2022</span><i></i><small>ChatGPT</small></button>
   </div>
-  <div class="history-panel panel" aria-live="polite"><div class="history-year" id="era-year">1956</div><div><p class="eyebrow" id="era-tag">НАЧАЛО НАПРАВЛЕНИЯ</p><h3 id="era-title">У идеи появляется имя.</h3><p id="era-text">Летний исследовательский проект в Дартмуте объединил учёных вокруг идеи искусственного интеллекта. Это важная точка становления области, а не момент появления первой «умной машины».</p><div class="history-limit"><span>НЕ ПУТАТЬ</span><p id="era-limit">Название направления не означало, что задача создания универсального интеллекта уже решена.</p></div></div></div>
+  <div class="history-panel panel" aria-live="polite"><div class="history-year" id="era-year">1956</div><div><p class="eyebrow" id="era-tag">ЗАРОЖДЕНИЕ ТЕРМИНА</p><h3 id="era-title">Семинар в Дартмуте</h3><p id="era-text">Летний семинар в Дартмутском колледже закрепил сам термин «искусственный интеллект» и собрал исследователей, которые начали системно изучать машинный вывод, поиск и обучение.</p><div class="history-limit"><span>ВАЖНО УЧЕСТЬ</span><p id="era-limit">Появление термина не означало, что задача создания универсального интеллекта была решена сразу.</p></div></div></div>
 </section>
 <section id="lab" class="section">
-  <div class="section-heading"><div><p class="eyebrow">03 / ТВОЯ ПЕРВАЯ МОДЕЛЬ</p><h2>Не рассказывай.<br><span class="accent">Покажи примеры.</span></h2></div><p>Добавь точки двух классов.<br>Модель попробует найти границу.</p></div>
-  <div class="learning-steps"><div><span>01</span><h3>Примеры</h3><p>Данные с известными ответами.</p></div><div><span>02</span><h3>Предсказание</h3><p>Модель оценивает класс точки.</p></div><div><span>03</span><h3>Ошибка</h3><p>Сравниваем оценку с ответом.</p></div><div><span>04</span><h3>Коррекция</h3><p>Меняем параметры. Повторяем.</p></div></div>
+  <div class="section-heading"><div><p class="eyebrow">03 / ПРАКТИЧЕСКИЙ ПРИМЕР</p><h2>Обучение простой модели</h2></div><p>Добавляйте точки двух классов и смотрите, как подбирается граница.</p></div>
+  <div class="learning-steps"><div><span>01</span><h3>Данные</h3><p>Набор точек с метками классов.</p></div><div><span>02</span><h3>Прогноз</h3><p>Модель оценивает класс точки.</p></div><div><span>03</span><h3>Ошибка</h3><p>Сравниваем прогноз с меткой.</p></div><div><span>04</span><h3>Подбор весов</h3><p>Шаг за шагом уменьшаем ошибку.</p></div></div>
   <div class="lab-grid">
-    <div class="lab-stage panel"><div class="stage-top"><span><i class="tiny-square"></i> CLASSIFICATION SANDBOX</span><span id="point-count">24 ТОЧКИ</span></div>
+    <div class="lab-stage panel"><div class="stage-top"><span><i class="tiny-square"></i> КЛАССИФИКАЦИЯ ТОЧЕК</span><span id="point-count">24 ТОЧКИ</span></div>
       <canvas id="classifier" tabindex="0" aria-label="Поле классификации. Добавляйте точки мышью или касанием. Для работы с клавиатуры используйте кнопку «Добавить точку» ниже."></canvas>
       <div class="stage-bottom"><span><i class="legend-dot class-a"></i> Класс A</span><span><i class="legend-dot class-b"></i> Класс B</span><span id="canvas-hint">Нажми на поле, чтобы добавить точку</span></div>
     </div>
-    <aside class="lab-controls panel"><p class="eyebrow">ПУЛЬТ УПРАВЛЕНИЯ</p><h3>Обучи. Проверь. Измени.</h3>
+    <aside class="lab-controls panel"><p class="eyebrow">УПРАВЛЕНИЕ</p><h3>Настройки примера</h3>
       <label class="field-label" for="dataset">Начальные данные</label><select id="dataset"><option value="easy">Два разделимых облака</option><option value="mixed">Перекрывающиеся облака</option><option value="xor">Шахматные квадранты (XOR)</option></select>
-      <span class="field-label">Действие на поле</span><div class="segmented" role="group" aria-label="Режим добавления точек"><button class="selected" data-mode="a" aria-pressed="true">Класс A</button><button data-mode="b" aria-pressed="false">Класс B</button><button data-mode="test" aria-pressed="false">Проверка</button></div>
+      <span class="field-label">Действие при клике</span><div class="segmented" role="group" aria-label="Режим добавления точек"><button class="selected" data-mode="a" aria-pressed="true">Класс A</button><button data-mode="b" aria-pressed="false">Класс B</button><button data-mode="test" aria-pressed="false">Проверка</button></div>
       <button id="add-point" class="button secondary full">Добавить случайную точку <span>+</span></button>
-      <div class="metrics"><div><span>Шаги обучения</span><strong id="epochs">0</strong></div><div><span>Точность на примерах</span><strong id="accuracy">—</strong></div><div><span>Ошибка (loss)</span><strong id="loss">—</strong></div></div>
+      <div class="metrics"><div><span>Шаги обучения</span><strong id="epochs">0</strong></div><div><span>Точность</span><strong id="accuracy">—</strong></div><div><span>Ошибка (loss)</span><strong id="loss">—</strong></div></div>
       <button id="train" class="button primary full">Обучить модель <span>↗</span></button><button id="reset" class="text-button">Сбросить параметры</button>
       <p id="lab-status" class="status-message" role="status">Модель ещё не обучена. Нажми «Обучить».</p>
     </aside>
   </div>
-  <div class="lab-explanation"><div><h3>Здесь настоящее обучение.</h3><p>Работает маленькая модель — логистическая регрессия с двумя признаками: координатами точки. Она корректирует три параметра с помощью градиентного спуска. Это машинное обучение, но не нейросеть и не аналог ChatGPT.</p></div><div><h3>Где проходит граница возможностей?</h3><p>Эта модель умеет проводить только прямую границу. Попробуй набор XOR: классы стоят по диагонали, и одной прямой их не разделить. Точность на обучающих примерах не доказывает качество на новых данных.</p></div></div>
+  <div class="lab-explanation"><div><h3>Как это работает</h3><p>Здесь используется простая логистическая регрессия по двум координатам (x и y). Алгоритм градиентного спуска постепенно меняет три параметра, чтобы разделить два класса.</p></div><div><h3>Ограничения</h3><p>Линейная модель проводит только прямую линию. На наборе XOR одной прямой недостаточно, а высокая точность на обучающих точках не гарантирует такой же результат на новых данных.</p></div></div>
 </section>
 <section id="language" class="section">
-  <div class="section-heading"><div><p class="eyebrow">04 / СЛЕДУЮЩИЙ ФРАГМЕНТ</p><h2>Ответ собирается<br>шаг за шагом.</h2></div><p>Контекст → вероятности → продолжение.<br>Здесь ты выбираешь следующий шаг.</p></div>
-  <div class="language-grid"><div class="language-console panel"><div class="stage-top"><span>TEXT GENERATION / УЧЕБНАЯ ИЛЛЮСТРАЦИЯ</span><span id="token-step">ШАГ 1 / 3</span></div><div class="generated-text" id="generated-text" aria-live="polite">На ночном небе ярко светит<span class="cursor" aria-hidden="true"></span></div><p class="console-label">ВЫБЕРИ ПРОДОЛЖЕНИЕ</p><div id="token-options" class="token-options"></div><div class="console-footer"><p id="token-feedback" role="status">Это заранее заданные вероятности, не вывод настоящей языковой модели.</p><button id="text-reset" class="text-button">Начать заново ↺</button></div></div><div class="language-explanation"><span class="large-symbol" aria-hidden="true">Aa<span>↗</span></span><h3>Правдоподобие — не истина.</h3><p>Языковая модель оценивает, какие токены могут продолжить контекст. Токен — фрагмент текста: иногда слово, иногда его часть или знак.</p><p>Современные модели учатся на больших объёмах данных. Архитектура Transformer использует механизм внимания, чтобы учитывать связи внутри контекста.</p><p class="callout">Мы показываем целые слова для удобства. Реальная токенизация сложнее, а выбор продолжения не всегда сводится к самому вероятному варианту.</p></div></div>
+  <div class="section-heading"><div><p class="eyebrow">04 / ГЕНЕРАЦИЯ ТЕКСТА</p><h2>Выбор следующего слова</h2></div><p>Выберите один из вариантов на каждом шаге и посмотрите, как меняется фраза.</p></div>
+  <div class="language-grid"><div class="language-console panel"><div class="stage-top"><span>УЧЕБНЫЙ ПРИМЕР / СЛОВА И ВЕСА</span><span id="token-step">ШАГ 1 / 3</span></div><div class="generated-text" id="generated-text" aria-live="polite">На ночном небе ярко светит<span class="cursor" aria-hidden="true"></span></div><p class="console-label">ВАРИАНТ ПРОДОЛЖЕНИЯ</p><div id="token-options" class="token-options"></div><div class="console-footer"><p id="token-feedback" role="status">Проценты в примере заданы вручную для демонстрации шагов генерации.</p><button id="text-reset" class="text-button">Начать заново ↺</button></div></div><div class="language-explanation"><span class="large-symbol" aria-hidden="true">Aa<span>↗</span></span><h3>Как строится ответ</h3><p>Языковая модель предсказывает вероятности следующих токенов на основе текущего контекста. Токеном может быть слово, часть слова или знак препинания.</p><p>В современных моделях на базе архитектуры Transformer механизм внимания помогает учитывать связь между словами по всей длине текста.</p><p class="callout">В этом примере для простоты взяты целые слова и учебные проценты. Настоящая модель работает с токенами и не всегда выбирает вариант с наибольшим процентом.</p></div></div>
 </section>
 <section id="limits" class="section">
-  <div class="section-heading"><div><p class="eyebrow">05 / КРИТИЧЕСКОЕ МЫШЛЕНИЕ</p><h2>Уверенный тон.<br>Не обязательно верный ответ.</h2></div><p>Проверь утверждение,<br>а не впечатление от него.</p></div>
-  <div class="claim-grid"><article class="claim panel"><p class="eyebrow">УТВЕРЖДЕНИЕ A</p><h3>«Токен — это всегда одно целое слово. Поэтому сто токенов — ровно сто слов».</h3><p>Звучит понятно. Но корректно ли это?</p><button class="button secondary reveal-claim" aria-expanded="false" aria-controls="claim-a">Проверить утверждение <span>↗</span></button><div id="claim-a" class="claim-answer" hidden><span class="verdict wrong">НЕКОРРЕКТНО</span><p>Токен может быть частью слова или знаком. Число токенов нельзя универсально приравнять к числу слов. Простота объяснения не гарантирует его точности.</p></div></article><article class="claim panel"><p class="eyebrow">УТВЕРЖДЕНИЕ B</p><h3>«Модель правильно классифицировала все учебные примеры. Значит, она никогда не ошибётся».</h3><p>Высокая метрика — ещё не вся картина.</p><button class="button secondary reveal-claim" aria-expanded="false" aria-controls="claim-b">Проверить утверждение <span>↗</span></button><div id="claim-b" class="claim-answer" hidden><span class="verdict wrong">ВЫВОД НЕ ОБОСНОВАН</span><p>Нужно оценить модель на данных, которые она не использовала при обучении. Даже хорошая проверка не гарантирует безошибочность в любых условиях.</p></div></article></div>
-  <p class="section-note">Утверждения выше составлены для упражнения, а не взяты из реального диалога с ИИ. Языковые модели могут генерировать фактические ошибки: проверяй важные ответы по независимым источникам.</p>
+  <div class="section-heading"><div><p class="eyebrow">05 / ТИПИЧНЫЕ ОШИБКИ</p><h2>Что стоит проверять</h2></div><p>Два распространённых утверждения — нажмите, чтобы посмотреть разбор.</p></div>
+  <div class="claim-grid"><article class="claim panel"><p class="eyebrow">УТВЕРЖДЕНИЕ 1</p><h3>«Токен — это всегда одно целое слово, поэтому 100 токенов равны 100 словам».</h3><p>Посмотрим, так ли это на практике.</p><button class="button secondary reveal-claim" aria-expanded="false" aria-controls="claim-a">Открыть разбор <span>↗</span></button><div id="claim-a" class="claim-answer" hidden><span class="verdict wrong">НЕ СОВСЕМ ТАК</span><p>Часто один токен — это только часть слова, окончание или знак. Количество токенов зависит от словаря и токенизатора конкретной модели.</p></div></article><article class="claim panel"><p class="eyebrow">УТВЕРЖДЕНИЕ 2</p><h3>«Если модель без ошибок прошла обучающую выборку, она не ошибётся и на новых данных».</h3><p>Проверим этот вывод.</p><button class="button secondary reveal-claim" aria-expanded="false" aria-controls="claim-b">Открыть разбор <span>↗</span></button><div id="claim-b" class="claim-answer" hidden><span class="verdict wrong">НЕ ГАРАНТИРУЕТСЯ</span><p>Модель может запомнить примеры из обучения, но ошибиться на непривычных данных. Важные факты из ответов моделей нужно сверять с источниками.</p></div></article></div>
+  <p class="section-note">Учебные примеры ниже приведены для разбора типовых заблуждений при работе с моделями.</p>
 </section>
 <section id="quiz" class="section">
-  <div class="quiz-grid"><div><p class="eyebrow">06 / ПРОВЕРКА ПОНИМАНИЯ</p><h2>Магии стало<br><span class="accent">чуть меньше?</span></h2><p class="lead">Пять вопросов. Не на память о датах — на понимание того, что происходит внутри.</p><div class="quiz-decoration" aria-hidden="true">?<span>KNOWLEDGE CHECK</span></div></div><div class="quiz-panel panel"><div class="stage-top"><span id="quiz-progress">ВОПРОС 1 / 5</span><span id="quiz-score">0 ВЕРНЫХ</span></div><div class="progress-track"><span id="quiz-bar"></span></div><h3 id="quiz-question"></h3><div id="quiz-options" class="quiz-options"></div><div id="quiz-explanation" class="quiz-explanation" role="status"></div><button id="quiz-next" class="button primary full" hidden>Следующий вопрос <span>→</span></button></div></div>
+  <div class="quiz-grid"><div><p class="eyebrow">06 / ПРОВЕРКА</p><h2>Небольшой тест</h2><p class="lead">Пять вопросов по темам выше, чтобы закрепить основные понятия.</p><div class="quiz-decoration" aria-hidden="true">?<span>ТЕСТ</span></div></div><div class="quiz-panel panel"><div class="stage-top"><span id="quiz-progress">ВОПРОС 1 / 5</span><span id="quiz-score">0 ВЕРНЫХ</span></div><div class="progress-track"><span id="quiz-bar"></span></div><h3 id="quiz-question"></h3><div id="quiz-options" class="quiz-options"></div><div id="quiz-explanation" class="quiz-explanation" role="status"></div><button id="quiz-next" class="button primary full" hidden>Следующий вопрос <span>→</span></button></div></div>
 </section>
-<section id="about" class="section about-section"><div><p class="eyebrow">ПРОЕКТ / ВЕРСИЯ 0.1</p><h2>Понимание вместо мистики.</h2><p>Учебный интерактивный сайт об искусственном интеллекте. Все демонстрации работают в браузере; данные лаборатории остаются в текущей вкладке и не отправляются на сервер. После обновления страницы эксперименты сбрасываются.</p><p class="muted">Автор: добавь своё имя · Учебное заведение: добавь название</p></div><div class="sources"><h3>Изучить глубже ↗</h3><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google / Machine Learning Crash Course <span>↗</span></a><a href="https://developers.google.com/machine-learning/crash-course/llm" target="_blank" rel="noopener noreferrer">Google / Языковые модели <span>↗</span></a><a href="https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai" target="_blank" rel="noopener noreferrer">Live Science / Поворотные моменты истории <span>↗</span></a><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">Attention Is All You Need / Статья 2017 года <span>↗</span></a></div></section>
+<section id="about" class="section about-section"><div><p class="eyebrow">О ПРОЕКТЕ</p><h2>Учебный сайт по теме AI</h2><p>Сайт выполнен в рамках учебной работы по дисциплине «Алгоритмизация и программирование». Все демонстрации работают в браузере без обращения к внешним API.</p><p class="muted">Студент: Угай Марк · Группа: И-2-25</p></div><div class="sources"><h3>Полезные материалы ↗</h3><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google — Machine Learning Crash Course <span>↗</span></a><a href="https://developers.google.com/machine-learning/crash-course/llm" target="_blank" rel="noopener noreferrer">Google — Большие языковые модели <span>↗</span></a><a href="https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai" target="_blank" rel="noopener noreferrer">Live Science — Этапы истории ИИ <span>↗</span></a><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">Статья «Attention Is All You Need» (2017) <span>↗</span></a></div></section>
 </main>
-<footer class="footer"><a class="logo" href="#home"><span class="logo-mark">AI</span><span>BEYOND MAGIC</span></a><span>СОЗДАНО, ЧТОБЫ РАЗОБРАТЬСЯ.</span><a href="#home">Наверх ↑</a></footer>
-<noscript><div class="noscript">Для интерактивных экспериментов включи JavaScript. Основной текст сайта доступен и без него.</div></noscript>
+<footer class="footer"><a class="logo" href="#home"><span class="logo-mark">AI</span><span>УЧЕБНЫЙ ГИД</span></a><span>УЧЕБНЫЙ ПРОЕКТ AI</span><a href="#home">Наверх ↑</a></footer>
+<noscript><div class="noscript">Для работы интерактивных блоков включите JavaScript в браузере.</div></noscript>
 </body>
 </html>
